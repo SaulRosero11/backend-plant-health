@@ -27,7 +27,7 @@ public class TreatmentLogEntity {
     @Column(name = "treatment_type", nullable = false, length = 100)
     private String treatmentType;
 
-    @Column(name = "notes")
+    @Column(name = "notes", columnDefinition = "TEXT")
     private String notes;
 
     @Column(name = "applied_at", nullable = false)

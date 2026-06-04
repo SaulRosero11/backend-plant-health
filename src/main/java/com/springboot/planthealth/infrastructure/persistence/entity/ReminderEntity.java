@@ -33,7 +33,7 @@ public class ReminderEntity {
     @Column(name = "is_done", nullable = false)
     private boolean done = false;
 
-    @Column(name = "notes")
+    @Column(name = "notes", columnDefinition = "TEXT")
     private String notes;
 
     @Column(name = "created_at", nullable = false)
